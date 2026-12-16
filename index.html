@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#172c32"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png">
+<title>Transform 86</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="eyebrow">YOUR PERSONAL FITNESS TRACKER</div><h1>TRANSFORM 86</h1><p>21 Dec 2026 – 12 Mar 2027</p></header>
+<nav>
+<button class="active" data-tab="home">Overview</button><button data-tab="daily">Daily log</button><button data-tab="training">Training</button><button data-tab="measure">Measurements</button><button data-tab="history">History & backup</button>
+</nav>
+<main>
+<section id="home" class="tab show">
+<div class="hero card"><div class="muted">CURRENT WEIGHT</div><div class="big" id="currentWeight">— kg</div><div class="muted">TARGET: 86 KG · <span id="remaining">—</span> kg to go</div><div class="track"><i id="progress"></i></div><small id="progressText">Log your first weigh-in to start tracking.</small></div>
+<div class="grid">
+<div class="card"><div class="muted">Weekly training target</div><strong>4 weights + 2 cardio</strong></div>
+<div class="card"><div class="muted">Daily steps target</div><strong>12,000</strong></div>
+<div class="card"><div class="muted">Protein target</div><strong>170–180g</strong></div>
+<div class="card"><div class="muted">Calorie planning average</div><strong>~2,000 kcal</strong></div>
+</div>
+<div class="card"><h2>Alcohol plan</h2><ul><li>1–25 Jan: alcohol-free</li><li>25–30 Jan: drinking permitted</li><li>30 Jan–11/12 Feb: alcohol-free</li><li>11/12 Feb–6 Mar: drinking permitted</li><li>6–12 Mar: alcohol-free</li><li>From 12 Mar: drinking permitted</li></ul><p class="muted small">Your plan is recorded here as a reference, not a judgement.</p></div>
+<div class="card"><h2>Latest entries</h2><div id="recent" class="muted">No entries yet.</div></div>
+</section>
+<section id="daily" class="tab">
+<div class="card"><h2>Daily check-in</h2><form id="dailyForm">
+<label>Date<input type="date" name="date" required value="2026-12-21"></label>
+<div class="grid"><label>Weight (kg)<input name="weight" type="number" step=".1" placeholder="95"></label><label>Calories<input name="calories" type="number" placeholder="2000"></label><label>Protein (g)<input name="protein" type="number" placeholder="180"></label><label>Steps<input name="steps" type="number" placeholder="12000"></label><label>Sleep (hours)<input name="sleep" type="number" step=".1" placeholder="8"></label><label>Water (litres)<input name="water" type="number" step=".1" placeholder="2.5"></label></div>
+<label>Training<select name="training"><option>Rest / recovery</option><option>Full Body A</option><option>Full Body B</option><option>Zone 2 Peloton</option><option>Cardio / HIIT (only if cleared)</option><option>Walking / rehabilitation</option><option>Swimming</option></select></label>
+<div class="grid"><label>Back discomfort (0–10)<input name="back" type="number" min="0" max="10" value="0"></label><label>Alcohol<select name="alcohol"><option>No</option><option>Yes</option></select></label></div>
+<label>Notes<textarea name="notes" rows="3" placeholder="Energy, symptoms, recovery, observations…"></textarea></label><button class="primary">Save daily entry</button></form></div>
+</section>
+<section id="training" class="tab">
+<div class="card"><h2>Weekly structure</h2><div class="schedule"><p><b>Mon</b> · Full Body A</p><p><b>Tue</b> · Full Body B</p><p><b>Wed</b> · 45 min Zone 2</p><p><b>Thu</b> · Full Body A</p><p><b>Fri</b> · Full Body B</p><p><b>Sat</b> · 30 min cardio, subject to physio clearance</p><p><b>Sun</b> · Recovery</p></div><p class="muted small">Your trainer's current programme excludes HIIT and several loaded movements pending clinical guidance. Follow your physio's advice.</p></div>
+<div class="card"><h2>Log a session</h2><form id="trainingForm"><label>Date<input type="date" name="date" value="2026-12-21" required></label><label>Session type<select name="type"><option>Full Body A</option><option>Full Body B</option><option>Zone 2 Peloton</option><option>HIIT (only if cleared)</option><option>Recovery ride</option><option>Rehabilitation</option><option>Walk</option><option>Swim</option></select></label><div class="grid"><label>Duration (min)<input name="duration" type="number"></label><label>Average watts<input name="watts" type="number"></label><label>Average heart rate<input name="hr" type="number"></label><label>RPE (1–10)<input name="rpe" type="number" min="1" max="10"></label></div><label>Exercises, sets, reps, loads<textarea name="details" rows="3"></textarea></label><label>Back response<textarea name="backNotes" rows="2"></textarea></label><button class="primary">Save training session</button></form></div>
+</section>
+<section id="measure" class="tab">
+<div class="card"><h2>Body measurements</h2><form id="measureForm"><label>Date<input type="date" name="date" value="2026-12-21" required></label><div class="grid"><label>Weight (kg)<input name="weight" type="number" step=".1"></label><label>Waist (cm)<input name="waist" type="number" step=".1"></label><label>Chest (cm)<input name="chest" type="number" step=".1"></label><label>Hips (cm)<input name="hips" type="number" step=".1"></label><label>Neck (cm)<input name="neck" type="number" step=".1"></label><label>Arm (cm)<input name="arm" type="number" step=".1"></label><label>Thigh (cm)<input name="thigh" type="number" step=".1"></label><label>Body fat estimate (%)<input name="bodyfat" type="number" step=".1"></label><label>Resting HR (bpm)<input name="resting" type="number"></label></div><label>Photo check-in<select name="photos"><option>Not recorded</option><option>Front, side and back taken</option></select></label><button class="primary">Save measurements</button></form></div>
+<div class="card"><h2>Latest measurements</h2><div id="latestMeasurements" class="muted">No measurements saved yet.</div></div>
+</section>
+<section id="history" class="tab">
+<div class="card"><h2>History & data backup</h2><p class="muted">Your entries are stored on this device/browser. Export a backup regularly, especially before changing phones or clearing Safari data.</p><button id="export" class="primary">Download backup (JSON)</button><label class="file">Restore from backup<input id="import" type="file" accept="application/json"></label><button id="csv">Download daily log (CSV)</button></div>
+<div class="card"><h2>Daily history</h2><div id="dailyHistory" class="muted">No entries yet.</div></div>
+<div class="card"><h2>Training history</h2><div id="trainingHistory" class="muted">No sessions yet.</div></div>
+</section>
+</main>
+<footer>Transform 86 · Personal tracking tool · Not medical advice</footer>
+<script src="app.js"></script>
+</body></html>
