@@ -1,27 +1,28 @@
-# Transform 86 – iPhone installable web app
+# Transform86 — Version 3
 
-## What this is
-An offline-capable, installable Progressive Web App (PWA). It stores entries locally in the browser on the device. It has no account, cloud sync, or server database.
+A mobile-first fitness tracker PWA for iPhone.
 
-## Publish it
-1. Create a GitHub account if you don't already have one.
-2. Create a new repository named `transform86`.
-3. Upload all files in this folder to the repository root (not the ZIP itself).
-4. In the repository, open Settings → Pages.
-5. Under Build and deployment, choose Deploy from a branch, select `main` and `/ (root)`, then Save.
-6. Wait for GitHub Pages to publish. Your URL will look like `https://YOUR-USERNAME.github.io/transform86/`.
-7. Open that URL in Safari on your iPhone.
+## Features
+- Daily dashboard with date selection, calorie progress ring, protein/carbohydrate/fat/fibre tracking, steps, weight, water and sleep.
+- Up to five manually entered meals per day. Meal totals update the dashboard immediately.
+- Protein target: 160g/day. Step target: 12,000/day. Calorie planning target: 2,000 kcal/day.
+- Weekly Monday–Sunday weight averages, comparison with the previous Monday–Sunday period, and kg / percentage change.
+- Daily check-ins, training log, body measurements, JSON backup/restore and CSV export.
+- Local browser storage and offline caching.
+- Apple Health step import via an iPhone Shortcut. The web app cannot access HealthKit directly; the Shortcut reads the user's step samples with permission and opens the app with a date and step-count URL parameter.
 
-GitHub Pages sites are publicly reachable. The app's personal tracking entries are not uploaded to GitHub; they remain in local browser storage. Do not put personal logs or backup JSON files in the repository.
+## Publish on GitHub Pages
+Upload the contents of this folder to the root of the repository and commit the changes. GitHub Pages should be configured to deploy from `main` and `/(root)`.
 
-## Add it to iPhone
-In Safari, open the published URL → Share → Add to Home Screen → enable Open as Web App → Add.
+## Important data note
+Data is stored locally in the browser on the device. It is not synced to a server. Export a JSON backup regularly. The app retains the existing localStorage key `transform86-v1` to preserve existing entries. Existing manually entered daily calorie/protein values remain visible as legacy daily totals; new meal entries are stored individually.
 
-## Backups
-Use History & backup → Download backup (JSON) regularly. To restore on the same or a new device, open the app and choose Restore from backup. Daily logs can also be exported as CSV.
+## Apple Health steps shortcut
+Create an iPhone Shortcut:
+1. Add `Find Health Samples`; set Type to `Steps` and filter Start Date to `is today`.
+2. Add `Calculate Statistics` and choose `Sum`.
+3. Add a `Text` action containing `https://gnnorman90.github.io/transform86/?steps=` followed by the Statistics variable, then `&date=` followed by the current date formatted `yyyy-MM-dd`.
+4. Add `Open URLs` and pass the Text result.
+5. Run once and approve Health access. A daily personal automation can run this shortcut at a chosen time.
 
-## Important limitations
-- Data is stored only in the browser on that device. It does not automatically sync between devices.
-- Clearing Safari website data can remove local entries; export backups regularly.
-- The app is a personal tracker, not medical software.
-- Follow your clinician's advice on exercise restrictions and progression.
+The app imports the step total when opened with `?steps=TOTAL&date=YYYY-MM-DD`. This integration is a user-triggered/automated Shortcut hand-off, not a direct live HealthKit connection.
