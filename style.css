@@ -108,3 +108,14 @@ input,select,textarea{border:1px solid #E2E6E0;border-radius:13px;padding:13px 1
   min-width:0;
 }
 .form-stack input[type="date"]::-webkit-calendar-picker-indicator{margin:0 0 0 4px}
+
+/* V6.4: Safari date control visual overflow workaround */
+.form-stack input[type="date"]{
+  width:92%!important;
+  inline-size:92%!important;
+  max-width:92%!important;
+  min-width:0!important;
+  box-sizing:border-box!important;
+  justify-self:start;
+  overflow:hidden;
+}
