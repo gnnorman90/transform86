@@ -1,21 +1,23 @@
 {
-  "name": "Transform86",
-  "short_name": "Transform86",
+  "name": "GN FORM",
+  "short_name": "GN FORM",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#F6F5F0",
-  "theme_color": "#F6F5F0",
+  "theme_color": "#244C3B",
   "icons": [
     {
       "src": "icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }

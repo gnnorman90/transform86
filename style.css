@@ -119,3 +119,7 @@ input,select,textarea{border:1px solid #E2E6E0;border-radius:13px;padding:13px 1
   justify-self:start;
   overflow:hidden;
 }
+
+/* GN FORM brand identity */
+.brand-logo{display:block;width:48px;height:48px;flex:0 0 48px;object-fit:contain;border-radius:13px}
+.brand .brand-logo{box-shadow:0 1px 3px rgba(20,45,32,.08)}
