@@ -73,3 +73,14 @@ input,select,textarea{border:1px solid #E2E6E0;border-radius:13px;padding:13px 1
   .button-row{gap:7px}
   .button-row>*{font-size:12px;padding:12px 9px}
 }
+
+/* V6.2: iOS Safari date-input containment and navigation icon */
+.form-grid{grid-template-columns:repeat(2,minmax(0,1fr));width:100%;overflow:visible}
+.form-grid label{min-width:0;width:100%;max-width:100%;overflow:hidden}
+.form-grid label.full{grid-column:1/-1}
+.form-grid input,.form-grid select{width:100%!important;min-width:0!important;max-width:100%!important;display:block;box-sizing:border-box;-webkit-appearance:none;appearance:none}
+.form-grid input[type="date"]{-webkit-appearance:none;appearance:none;min-width:0!important;width:100%!important;max-width:100%!important;padding-left:10px;padding-right:8px;font-size:15px}
+.nav-dumbbell{display:block!important;position:relative;width:23px;height:20px;margin:0 auto}
+.nav-dumbbell:before{content:"";position:absolute;left:5px;right:5px;top:8px;height:4px;background:currentColor;border-radius:3px}
+.nav-dumbbell:after{content:"";position:absolute;left:1px;top:4px;width:5px;height:12px;border-radius:2px;background:currentColor;box-shadow:16px 0 0 currentColor}
+@media(max-width:430px){.form-grid{column-gap:10px}.form-grid input[type="date"]{font-size:14px;letter-spacing:-.4px}}
