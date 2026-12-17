@@ -1,11 +1,11 @@
 {
-  "name": "Transform 86",
-  "short_name": "Transform 86",
+  "name": "Transform86",
+  "short_name": "Transform86",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#f3f5f3",
-  "theme_color": "#172c32",
-  "description": "Personal fitness, nutrition and body-composition tracker",
+  "background_color": "#F6F5F0",
+  "theme_color": "#F6F5F0",
   "icons": [
     {
       "src": "icon-192.png",

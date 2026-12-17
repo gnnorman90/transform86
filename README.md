@@ -1,38 +1,34 @@
-# Transform86 Version 4
+# Transform86 — Design Edition (V6)
 
-A mobile-first personal fitness tracker published as a static GitHub Pages PWA.
+A warm, premium fitness-tracking PWA designed primarily for iPhone Safari and Add to Home Screen.
 
-## Version 4 additions
-- Monday–Sunday weekly weight averages, weekly change in kg and percentage.
-- Weekly nutrition, step, training and alcohol summaries with data-based coaching observations.
-- Five-meal daily limit with calories, protein, carbohydrate, fat and fibre totals.
-- Detailed exercise logging (sets, reps, load) and comparison with previous logged loads.
-- Body measurements and locally stored, resized progress photos.
-- Alcohol-free streak and weekly drink count.
-- Apple Health step import through an iPhone Shortcut URL.
-- JSON backup/restore and daily CSV export.
+## Included
+- Overview with combined forest-green nutrition card, weight and steps quick-entry cards, training/mobility shortcuts and compact Monday–Sunday summary.
+- Direct weight and step editing using bottom sheets.
+- Nutrition logging with calories, protein, carbs and fat; maximum five meals per day.
+- Training history with set/reps/load logging and Programme A / Programme B document slots.
+- Mobility routine checklist with user-added exercises.
+- Measurements, progress photos and side-by-side photo comparison.
+- Weekly reporting, weight trend chart and indicative projection.
+- Alcohol calendar/logging, JSON backup/restore and CSV export.
+- Local storage; no account or cloud sync.
 
-## Update existing GitHub Pages repository
-1. Export a JSON backup from the current app before updating.
-2. Extract this ZIP.
-3. In the repository root, upload and replace `index.html`, `app.js`, `style.css`, and `sw.js`.
-4. Commit the changes. Keep `manifest.webmanifest` and the two icons already in the repository (they are also included in this package).
-5. Open the site in Safari and refresh. If the old version remains, close the tab, reopen the site, and refresh again. The service worker cache name is bumped to v4.
+## Start fresh
+This V6 package is intended as a fresh launch. It uses the existing `transform86-v1` browser storage key for compatibility with the earlier prototype, but the app will show an empty starting state in a fresh browser profile. If you have previously entered test data in the same browser, export a backup first or clear the app's site data if you genuinely want a blank start.
 
-## Data compatibility and privacy
-- Uses the existing `localStorage` key `transform86-v1` to preserve existing entries.
-- Data, including compressed progress photos, stays in this browser on this device. There is no account, server database, or cloud synchronisation in this static version.
-- Export JSON backups regularly. Keep backups private; they may contain body measurements and personal progress photos.
-- Do not commit personal exports or backups to the public GitHub repository.
+## Important notes
+- Steps are entered manually. There is no Apple Health integration.
+- Programme A and B document uploads are saved locally in IndexedDB. Uploading a PDF or Word file does not automatically extract its exercise list. When the trainer's routines are ready, the exercise names, order, prescribed sets and reps can be entered as saved programme templates in a subsequent update.
+- Mobility starts empty and can be populated later.
+- Body-fat percentage is manually entered; it is not automatically inferred from photos.
+- Data is stored in this browser on this device. Export backups regularly. Clearing Safari website data can erase local records.
+- The weight trend projection is indicative only and is shown after sufficient weekly averages are available.
 
-## Apple Health
-A web app hosted on GitHub Pages cannot access HealthKit directly. To import steps, create an iPhone Shortcut that sums today's Health Samples of type Steps and opens:
-`https://gnnorman90.github.io/transform86/?steps=STEP_TOTAL&date=YYYY-MM-DD`
-The app imports the value for that date. Shortcuts/automation behaviour and permissions are controlled by iOS.
+## Install on iPhone
+1. Upload the contents of this folder to the root of the GitHub Pages repository.
+2. Open the published site in Safari.
+3. Tap Share → Add to Home Screen.
+4. Launch Transform86 from the Home Screen.
 
-## Targets
-- Calories: 2,000 kcal/day (planning value, adjustable in a future release)
-- Protein: 160g/day
-- Steps: 12,000/day
-- Sleep: 8 hours/day
-- Water: 2.5 litres/day
+## Version
+V6 — Design Edition. UI redesign based on the approved warm/premium hybrid direction.
