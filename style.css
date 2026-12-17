@@ -84,3 +84,27 @@ input,select,textarea{border:1px solid #E2E6E0;border-radius:13px;padding:13px 1
 .nav-dumbbell:before{content:"";position:absolute;left:5px;right:5px;top:8px;height:4px;background:currentColor;border-radius:3px}
 .nav-dumbbell:after{content:"";position:absolute;left:1px;top:4px;width:5px;height:12px;border-radius:2px;background:currentColor;box-shadow:16px 0 0 currentColor}
 @media(max-width:430px){.form-grid{column-gap:10px}.form-grid input[type="date"]{font-size:14px;letter-spacing:-.4px}}
+
+/* V6.3: contain native iOS date controls inside their cards */
+.form-stack{width:100%;min-width:0;max-width:100%;grid-template-columns:minmax(0,1fr)}
+.form-stack>label{display:grid;grid-template-columns:minmax(0,1fr);min-width:0;width:100%;max-width:100%;overflow:hidden}
+.form-stack>label>input,
+.form-stack>label>input[type="date"]{
+  display:block;
+  box-sizing:border-box!important;
+  width:100%!important;
+  min-width:0!important;
+  max-width:100%!important;
+  inline-size:100%!important;
+  min-inline-size:0!important;
+  margin:0!important;
+  padding-left:12px;
+  padding-right:12px;
+  -webkit-appearance:none;
+  appearance:none;
+}
+.form-stack input[type="date"]::-webkit-date-and-time-value{
+  text-align:left;
+  min-width:0;
+}
+.form-stack input[type="date"]::-webkit-calendar-picker-indicator{margin:0 0 0 4px}
