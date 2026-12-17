@@ -1,28 +1,38 @@
-# Transform86 — Version 3
+# Transform86 Version 4
 
-A mobile-first fitness tracker PWA for iPhone.
+A mobile-first personal fitness tracker published as a static GitHub Pages PWA.
 
-## Features
-- Daily dashboard with date selection, calorie progress ring, protein/carbohydrate/fat/fibre tracking, steps, weight, water and sleep.
-- Up to five manually entered meals per day. Meal totals update the dashboard immediately.
-- Protein target: 160g/day. Step target: 12,000/day. Calorie planning target: 2,000 kcal/day.
-- Weekly Monday–Sunday weight averages, comparison with the previous Monday–Sunday period, and kg / percentage change.
-- Daily check-ins, training log, body measurements, JSON backup/restore and CSV export.
-- Local browser storage and offline caching.
-- Apple Health step import via an iPhone Shortcut. The web app cannot access HealthKit directly; the Shortcut reads the user's step samples with permission and opens the app with a date and step-count URL parameter.
+## Version 4 additions
+- Monday–Sunday weekly weight averages, weekly change in kg and percentage.
+- Weekly nutrition, step, training and alcohol summaries with data-based coaching observations.
+- Five-meal daily limit with calories, protein, carbohydrate, fat and fibre totals.
+- Detailed exercise logging (sets, reps, load) and comparison with previous logged loads.
+- Body measurements and locally stored, resized progress photos.
+- Alcohol-free streak and weekly drink count.
+- Apple Health step import through an iPhone Shortcut URL.
+- JSON backup/restore and daily CSV export.
 
-## Publish on GitHub Pages
-Upload the contents of this folder to the root of the repository and commit the changes. GitHub Pages should be configured to deploy from `main` and `/(root)`.
+## Update existing GitHub Pages repository
+1. Export a JSON backup from the current app before updating.
+2. Extract this ZIP.
+3. In the repository root, upload and replace `index.html`, `app.js`, `style.css`, and `sw.js`.
+4. Commit the changes. Keep `manifest.webmanifest` and the two icons already in the repository (they are also included in this package).
+5. Open the site in Safari and refresh. If the old version remains, close the tab, reopen the site, and refresh again. The service worker cache name is bumped to v4.
 
-## Important data note
-Data is stored locally in the browser on the device. It is not synced to a server. Export a JSON backup regularly. The app retains the existing localStorage key `transform86-v1` to preserve existing entries. Existing manually entered daily calorie/protein values remain visible as legacy daily totals; new meal entries are stored individually.
+## Data compatibility and privacy
+- Uses the existing `localStorage` key `transform86-v1` to preserve existing entries.
+- Data, including compressed progress photos, stays in this browser on this device. There is no account, server database, or cloud synchronisation in this static version.
+- Export JSON backups regularly. Keep backups private; they may contain body measurements and personal progress photos.
+- Do not commit personal exports or backups to the public GitHub repository.
 
-## Apple Health steps shortcut
-Create an iPhone Shortcut:
-1. Add `Find Health Samples`; set Type to `Steps` and filter Start Date to `is today`.
-2. Add `Calculate Statistics` and choose `Sum`.
-3. Add a `Text` action containing `https://gnnorman90.github.io/transform86/?steps=` followed by the Statistics variable, then `&date=` followed by the current date formatted `yyyy-MM-dd`.
-4. Add `Open URLs` and pass the Text result.
-5. Run once and approve Health access. A daily personal automation can run this shortcut at a chosen time.
+## Apple Health
+A web app hosted on GitHub Pages cannot access HealthKit directly. To import steps, create an iPhone Shortcut that sums today's Health Samples of type Steps and opens:
+`https://gnnorman90.github.io/transform86/?steps=STEP_TOTAL&date=YYYY-MM-DD`
+The app imports the value for that date. Shortcuts/automation behaviour and permissions are controlled by iOS.
 
-The app imports the step total when opened with `?steps=TOTAL&date=YYYY-MM-DD`. This integration is a user-triggered/automated Shortcut hand-off, not a direct live HealthKit connection.
+## Targets
+- Calories: 2,000 kcal/day (planning value, adjustable in a future release)
+- Protein: 160g/day
+- Steps: 12,000/day
+- Sleep: 8 hours/day
+- Water: 2.5 litres/day
