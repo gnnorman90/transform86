@@ -52,3 +52,7 @@ V8 — GN FORM rebrand.
 
 ## Version
 V12 — compact training routine selection.
+
+
+## V14 interface update
+Strength, Mobility and Cardio now use matching selector cards with prominent action buttons and date fields. Workout A/B, Mobility and Cardio forms expand only when selected. The Mobility button turns forest green when the day's full routine is logged.

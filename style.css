@@ -153,3 +153,16 @@ input,select,textarea{border:1px solid #E2E6E0;border-radius:13px;padding:13px 1
 .mobility-panel.mobility-complete .mobility-summary strong,.mobility-panel.mobility-complete .mobility-summary span,.mobility-panel.mobility-complete .mobility-chevron{color:#fff}
 .mobility-panel.mobility-complete #mobilityContent{background:#fffefa;color:var(--ink)}
 .mobility-panel.mobility-complete .mobility-summary{background:#244c3b}
+
+/* V14: consistent selector cards for strength, mobility and cardio */
+.training-section-card .section-head{margin-bottom:16px}
+.training-choice-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.training-choice-row .secondary-btn,.section-main-button{min-height:74px;border-radius:22px;font-size:18px;font-weight:800;padding:16px 10px}
+.section-main-button{width:100%;margin-bottom:18px}
+.section-date-label{display:grid;gap:8px;width:100%;font-size:14px;font-weight:750;color:#657067;margin:0 0 16px}
+.section-date-label input[type="date"]{width:100%;max-width:100%;min-width:0;box-sizing:border-box;min-height:70px;padding:14px 16px;border:2px solid #e3e4df;border-radius:22px;background:#fbfcfa;font-size:20px;font-weight:750;color:var(--ink)}
+#strengthForm,#cardioForm,#mobilityContent{margin-top:8px}
+#mobilityContent .muted{font-size:13px;line-height:1.5;margin:0 0 12px}
+#showMobility.mobility-complete-button{background:#244c3b!important;color:#fff!important}
+#showMobility.selected-workout,#showCardio.selected-workout{background:#244c3b!important;color:#fff!important}
+#showMobility.unselected-workout,#showCardio.unselected-workout{background:#dce9df!important;color:#244c3b!important}
