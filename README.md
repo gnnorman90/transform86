@@ -1,4 +1,4 @@
-# GN FORM — Version 7
+# GN FORM — Version 10
 
 GN FORM is the renamed and rebranded edition of the Transform86 fitness-tracking PWA.
 
@@ -36,3 +36,8 @@ V8 — GN FORM rebrand.
 - Two sets per side for unilateral exercises; Cat–Cow has two sets.
 - Each exercise can be logged by reps or time, set by set.
 - Mobility logs are saved in the existing local browser data store.
+
+
+## V10 update
+- Workout A and Workout B buttons now swap selected/unselected colours when tapped: selected is dark forest green; unselected is light green.
+- The full eight-exercise mobility routine is included in the Training screen, with two sets per side (Cat–Cow: two sets total) and reps/time logging.
