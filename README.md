@@ -28,4 +28,11 @@ Upload the contents of this folder to the root of the existing GitHub Pages repo
 After deployment, open the app in Safari and refresh. If installed on the Home Screen, close and reopen it. iOS may retain the old Home Screen icon until the shortcut is removed and re-added; this is a platform cache behaviour.
 
 ## Version
-V7 — GN FORM rebrand.
+V8 — GN FORM rebrand.
+
+
+## V9 mobility update
+- Built-in mobility routine: nerve flossing, hip flexor stretches, hamstring stretches, Cat–Cow, glute stretches, ankle dorsiflexion, inward ankle inversion and outward ankle inversion.
+- Two sets per side for unilateral exercises; Cat–Cow has two sets.
+- Each exercise can be logged by reps or time, set by set.
+- Mobility logs are saved in the existing local browser data store.
