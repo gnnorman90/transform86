@@ -131,3 +131,11 @@ input,select,textarea{border:1px solid #E2E6E0;border-radius:13px;padding:13px 1
 
 /* V10: selected workout is forest green; alternate workout is light green */
 #startWorkoutA,#startWorkoutB{transition:background .18s ease,color .18s ease}#startWorkoutA.selected-workout,#startWorkoutB.selected-workout{background:#244c3b!important;color:#fff!important}#startWorkoutA.unselected-workout,#startWorkoutB.unselected-workout{background:#dce9df!important;color:#244c3b!important}
+
+/* Training routines are revealed only after a choice is made. */
+[hidden]{display:none!important}
+.training-choice-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.training-choice-row button{min-width:0;padding:13px 8px}
+#startWorkoutA,#startWorkoutB,#showMobility{transition:background .18s ease,color .18s ease}
+#startWorkoutA.selected-workout,#startWorkoutB.selected-workout,#showMobility.selected-workout{background:#244c3b!important;color:#fff!important}
+#startWorkoutA.unselected-workout,#startWorkoutB.unselected-workout,#showMobility.unselected-workout{background:#dce9df!important;color:#244c3b!important}

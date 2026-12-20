@@ -41,3 +41,14 @@ V8 — GN FORM rebrand.
 ## V10 update
 - Workout A and Workout B buttons now swap selected/unselected colours when tapped: selected is dark forest green; unselected is light green.
 - The full eight-exercise mobility routine is included in the Training screen, with two sets per side (Cat–Cow: two sets total) and reps/time logging.
+
+## V12 training screen update
+- Strength exercise forms and the mobility routine are hidden until the user selects Workout A, Workout B or Mobility.
+- Workout selector labels are simplified to Workout A and Workout B; weekday labels are removed.
+- The selected routine button uses dark forest green; inactive choices use light green.
+- Cardio logging and training history remain visible independently of the selected routine.
+- Existing local storage key remains `transform86-v1`.
+- Service-worker cache updated to `gn-form-v12`.
+
+## Version
+V12 — compact training routine selection.
