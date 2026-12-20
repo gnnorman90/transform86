@@ -139,3 +139,17 @@ input,select,textarea{border:1px solid #E2E6E0;border-radius:13px;padding:13px 1
 #startWorkoutA,#startWorkoutB,#showMobility{transition:background .18s ease,color .18s ease}
 #startWorkoutA.selected-workout,#startWorkoutB.selected-workout,#showMobility.selected-workout{background:#244c3b!important;color:#fff!important}
 #startWorkoutA.unselected-workout,#startWorkoutB.unselected-workout,#showMobility.unselected-workout{background:#dce9df!important;color:#244c3b!important}
+
+/* V13: compact training choices and a collapsed daily mobility habit */
+.training-choice-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mobility-panel{padding:0;overflow:hidden}
+.mobility-summary{width:100%;display:flex;align-items:center;gap:12px;border:0;background:transparent;padding:18px 17px;text-align:left;color:var(--ink);min-height:66px}
+.mobility-summary strong{font-size:16px;font-weight:750;flex:1}
+.mobility-summary span{font-size:11px;color:var(--muted);font-weight:650;white-space:nowrap}
+.mobility-summary .mobility-chevron{font-size:19px;transition:transform .18s ease;color:var(--green)}
+.mobility-summary.expanded .mobility-chevron{transform:rotate(180deg)}
+#mobilityContent{padding:0 17px 17px}
+.mobility-panel.mobility-complete{background:#244c3b;border-color:#244c3b;color:#fff}
+.mobility-panel.mobility-complete .mobility-summary strong,.mobility-panel.mobility-complete .mobility-summary span,.mobility-panel.mobility-complete .mobility-chevron{color:#fff}
+.mobility-panel.mobility-complete #mobilityContent{background:#fffefa;color:var(--ink)}
+.mobility-panel.mobility-complete .mobility-summary{background:#244c3b}
