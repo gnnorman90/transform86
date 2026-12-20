@@ -56,3 +56,10 @@ V12 — compact training routine selection.
 
 ## V14 interface update
 Strength, Mobility and Cardio now use matching selector cards with prominent action buttons and date fields. Workout A/B, Mobility and Cardio forms expand only when selected. The Mobility button turns forest green when the day's full routine is logged.
+
+
+## V15 changes
+- Removed the redundant Workout dropdown; Workout A/B buttons are the only strength selector.
+- Standardised the Strength, Mobility and Cardio sections: selector button(s), date field, then collapsed logging form.
+- Cardio remains collapsed until its Cardio button is tapped.
+- Mobility remains collapsed until its Mobility button is tapped.
