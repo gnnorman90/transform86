@@ -182,3 +182,10 @@ input,select,textarea{border:1px solid #E2E6E0;border-radius:13px;padding:13px 1
 #strengthForm,#cardioForm,#mobilityContent{min-width:0;max-width:100%;overflow:hidden}
 #startWorkoutA.selected-workout,#startWorkoutB.selected-workout,#showMobility.selected-workout,#showCardio.selected-workout{background:#244c3b!important;color:#fff!important}
 #startWorkoutA.unselected-workout,#startWorkoutB.unselected-workout,#showMobility.unselected-workout,#showCardio.unselected-workout{background:#dce9df!important;color:#244c3b!important}
+
+/* GN FORM V17: compact superset variation selector */
+.variation-picker{padding:12px;margin:0 0 12px;background:var(--surface-soft,#F6F5F0);border:1px solid var(--line,#E4E8E2);border-radius:14px}
+.variation-picker .button-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.variation-picker .secondary-btn{min-height:42px;padding:9px 10px;font-size:13px;line-height:1.25;white-space:normal}
+.exercise-template .exercise-meta{margin-top:4px}
+.exercise-template .sets>.exercise-meta{margin:10px 0 6px;font-weight:600;color:var(--muted,#68756B)}
