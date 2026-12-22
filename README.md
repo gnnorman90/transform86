@@ -1,4 +1,4 @@
-# GN FORM — Version 10
+# GN FORM — Version 18
 
 GN FORM is the renamed and rebranded edition of the Transform86 fitness-tracking PWA.
 
