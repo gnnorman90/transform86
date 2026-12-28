@@ -194,3 +194,17 @@ input,select,textarea{border:1px solid #E2E6E0;border-radius:13px;padding:13px 1
 .variation-picker .variation-option{transition:background .18s ease,color .18s ease,border-color .18s ease;min-height:44px}
 .variation-picker .variation-option.variation-active{background:#244c3b!important;color:#fff!important;border-color:#244c3b!important;box-shadow:0 0 0 2px rgba(36,76,59,.12)}
 .variation-picker .variation-option.variation-inactive{background:#dce9df!important;color:#244c3b!important;border-color:#dce9df!important}
+
+/* Training history: compact Apple-like summary rows with drill-down details */
+.training-history-entry{display:block;width:100%;text-align:left;color:var(--ink);font-family:inherit;background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:12px 2px;cursor:pointer}
+.training-history-entry:first-child{border-top:0}
+.training-history-entry strong{display:block;font-size:12px;font-weight:750}
+.training-history-entry small{display:block;color:var(--muted);font-size:10px;margin-top:4px}
+.training-history-entry:active{opacity:.68}
+.history-exercises{display:grid;gap:13px;max-height:55vh;overflow:auto;margin:12px 0}
+.history-exercise{border-top:1px solid var(--line);padding-top:10px}
+.history-exercise>strong{display:block;font-size:12px;margin-bottom:7px}
+.history-detail-row{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid #eeede7;font-size:11px}
+.history-detail-row span:last-child{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.training-detail-modal{max-height:82vh;overflow:auto}
+.exercise-template input::placeholder{color:#b9c0ba;opacity:1}
