@@ -1,3 +1,3 @@
-GN FORM V21
+GN FORM V22
 
-Adds an explicit, confirmation-protected delete action to individual training history detail views. Existing local data storage key is unchanged.
+Allows any non-negative decimal value for strength exercise weights, rather than restricting entries to 0.5 kg increments. Existing local storage key is unchanged.
